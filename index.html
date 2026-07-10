@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>The Little Adventure 🌸</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="background"></div>
+
+<div id="app">
+
+<div id="progressContainer">
+<div id="progressBar"></div>
+</div>
+
+<section class="screen active" id="screen1">
+
+<h1>Hey Rithii,well miss pretty too😂🌸</h1>
+
+<p class="typing"></p>
+
+<button onclick="nextScreen()">
+
+Begin ✨
+
+</button>
+
+</section>
+
+<section class="screen" id="screen2">
+
+<h2>Question 1</h2>
+
+<p>
+
+What's your idea of a perfect Saturday?
+
+</p>
+
+<button onclick="answer('Saturday','Beach 🌊')">🌊 Beach</button>
+
+<button onclick="answer('Saturday','Cafe ☕')">☕ Cafe</button>
+
+<button onclick="answer('Saturday','Movie 🎬')">🎬 Movie</button>
+
+<button onclick="answer('Saturday','Bookstore 📚')">📚 Bookstore</button>
+
+</section>
+
+<section class="screen" id="screen3">
+
+<h2>Question 2</h2>
+
+<p>
+
+If someone gave you two flight tickets...
+
+where would you go?
+
+</p>
+
+<button onclick="answer('Trip','Japan 🇯🇵')">🇯🇵 Japan</button>
+
+<button onclick="answer('Trip','Switzerland 🇨🇭')">🇨🇭 Switzerland</button>
+
+<button onclick="answer('Trip','Maldives 🇲🇻')">🇲🇻 Maldives</button>
+
+<button onclick="answer('Trip','Korea 🇰🇷')">🇰🇷 Korea</button>
+
+</section>
+
+<section class="screen" id="screen4">
+
+<h2>Question 3</h2>
+
+<p>
+
+Which quality do you admire most?
+
+</p>
+
+<button onclick="answer('Quality','Kindness ❤️')">❤️ Kindness</button>
+
+<button onclick="answer('Quality','Humour 😂')">😂 Humour</button>
+
+<button onclick="answer('Quality','Honesty 🌸')">🌸 Honesty</button>
+
+<button onclick="answer('Quality','Ambition 🚀')">🚀 Ambition</button>
+
+</section>
+<!-- Screen 5 -->
+
+<section class="screen" id="screen5">
+
+<h2>Question 4</h2>
+
+<p>
+
+Which small thing makes you happiest?
+
+</p>
+
+<button onclick="answer('Happy','Watching Sunset 🌅')">
+🌅 Watching Sunset
+</button>
+
+<button onclick="answer('Happy','Listening Music 🎧')">
+🎧 Listening Music
+</button>
+
+<button onclick="answer('Happy','Late Night Talks 🌙')">
+🌙 Late Night Talks
+</button>
+
+<button onclick="answer('Happy','Travelling ✈️')">
+✈️ Travelling
+</button>
+
+</section>
+
+<!-- Screen 6 -->
+
+<section class="screen" id="screen6">
+
+<h2>Question 5</h2>
+
+<p>
+
+If we ever meet someday...
+
+which sounds the most fun?
+
+</p>
+
+<button onclick="answer('Meet','☕ Coffee Date')">
+☕ Coffee
+</button>
+
+<button onclick="answer('Meet','🍕 Pizza')">
+🍕 Pizza
+</button>
+
+<button onclick="answer('Meet','🌊 Marina Beach')">
+🌊 Beach
+</button>
+
+<button onclick="answer('Meet','🎳 Bowling')">
+🎳 Bowling
+</button>
+
+</section>
+
+<!-- Screen 7 -->
+
+<section class="screen" id="screen7">
+
+<h2>Question 6</h2>
+
+<p>
+Choose <b>3 words</b> that describe you best.
+</p>
+
+<button onclick="toggleChoice(this,'😊 Calm')">😊 Calm</button>
+
+<button onclick="toggleChoice(this,'😂 Funny')">😂 Funny</button>
+
+<button onclick="toggleChoice(this,'🌸 Caring')">🌸 Caring</button>
+
+<button onclick="toggleChoice(this,'🌍 Adventurous')">🌍 Adventurous</button>
+
+<button onclick="toggleChoice(this,'💪 Ambitious')">💪 Ambitious</button>
+
+<button onclick="toggleChoice(this,'🧠 Curious')">🧠 Curious</button>
+
+<br><br>
+
+<button onclick="saveChoices()">
+Continue ✨
+</button>
+
+</section>
+
+<!-- Screen 8 -->
+
+<section class="screen" id="screen8">
+
+<h2>One Honest Question 💜</h2>
+
+<p>
+
+What's your secret that you won't tell anyone
+
+</p>
+
+<textarea
+id="dream"
+placeholder="Type here..."></textarea>
+
+<br><br>
+
+<button onclick="saveDream()">
+
+Continue ✨
+
+</button>
+
+</section>
+
+<!-- Screen 9 -->
+
+<section class="screen" id="screen9">
+
+<h2>🌸 Finished</h2>
+
+<p>
+
+You actually completed everything.
+
+That made me smile. 😊
+
+</p>
+
+<button onclick="showResult()">
+
+See My Answers ❤️
+
+</button>
+
+</section>
+
+<!-- Screen 10 -->
+
+<section class="screen" id="screen10">
+
+<h1>Thanks, Rithiiii 🌸</h1>
+
+<div id="resultCard">
+
+</div>
+
+<p>
+
+Hope you loved it!!!
+Just a boy showing his skills to his fav😂
+
+</p>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
